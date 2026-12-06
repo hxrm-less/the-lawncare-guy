@@ -1,0 +1,47 @@
+[
+  {
+    "img": "hero.webp",
+    "source_file": "photos/12/0.jpg",
+    "width": 1400,
+    "quality": 72,
+    "alt": "Back yard mowed in wavy stripes behind two-story homes",
+    "by_owner": true,
+    "author": "The LawnCare Guy"
+  },
+  {
+    "img": "work-1.webp",
+    "source_file": "photos/12/1.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Stand-on mower parked on a freshly striped lawn under a large tree",
+    "by_owner": true,
+    "author": "The LawnCare Guy"
+  },
+  {
+    "img": "work-2.webp",
+    "source_file": "photos/12/4.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Stand-on mower on a striped field beside a white rail fence",
+    "by_owner": true,
+    "author": "The LawnCare Guy"
+  },
+  {
+    "img": "work-3.webp",
+    "source_file": "photos/12/2.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Mowed front lawn and trimmed hedge beside the driveway of a two-story home",
+    "by_owner": true,
+    "author": "The LawnCare Guy"
+  },
+  {
+    "img": "work-4.webp",
+    "source_file": "photos/12/6.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Striped back-yard lawn seen from above, bordered by trees and shrubs",
+    "by_owner": true,
+    "author": "The LawnCare Guy"
+  }
+]
